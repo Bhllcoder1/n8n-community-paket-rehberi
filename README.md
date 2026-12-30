@@ -143,9 +143,7 @@ Nodes for AI services, LLMs, transcription, and content generation.
 |------|:-----:|----------|
 | [`n8n-nodes-pdfkit`](https://www.npmjs.com/package/n8n-nodes-pdfkit) | 10,255 | PDF creation and editing |
 | [`n8n-nodes-notion-markdown`](https://www.npmjs.com/package/n8n-nodes-notion-markdown) | 830 | Notion block and Markdown conversion |
-| [`n8n-nodes-obsidian`](https://www.npmjs.com/package/n8n-nodes-obsidian) | 456 | Work with Obsidian notes |
 | [`@docuseal/n8n-nodes-docuseal`](https://www.npmjs.com/package/@docuseal/n8n-nodes-docuseal) | 875 | DocuSeal e-signature platform |
-| [`n8n-nodes-pdf-excel`](https://www.npmjs.com/package/n8n-nodes-pdf-excel) | 421 | PDF and Excel file processing |
 
 *Note: GitHub, GitLab, Jira, Linear, Notion, Trello, Asana, Todoist — built-in.*
 
@@ -166,7 +164,6 @@ Nodes for AI services, LLMs, transcription, and content generation.
 | [`n8n-nodes-ffmpeg-media-tools`](https://www.npmjs.com/package/n8n-nodes-ffmpeg-media-tools) | 2,676 | FFmpeg media tools |
 | [`n8n-nodes-fishaudio`](https://www.npmjs.com/package/n8n-nodes-fishaudio) | 3,858 | Audio processing |
 | [`@firefliesai/n8n-nodes-fireflies`](https://www.npmjs.com/package/@firefliesai/n8n-nodes-fireflies) | 11,113 | Fireflies.ai meeting notes |
-| [`@fresent/n8n-nodes-tiktok`](https://www.npmjs.com/package/@fresent/n8n-nodes-tiktok) | 430 | TikTok API |
 | [`@mazix/n8n-nodes-converter-documents`](https://www.npmjs.com/package/@mazix/n8n-nodes-converter-documents) | 29,192 | Document converter |
 
 ---
@@ -188,7 +185,6 @@ Nodes that don't fit a category but are still very useful:
 | [`n8n-nodes-merge`](https://www.npmjs.com/package/n8n-nodes-merge) | 1,992 | Data merging tool |
 | [`n8n-nodes-gleanclient`](https://www.npmjs.com/package/n8n-nodes-gleanclient) | 1,869 | Glean enterprise search |
 | [`@blotato/n8n-nodes-blotato`](https://www.npmjs.com/package/@blotato/n8n-nodes-blotato) | 4,134 | Blotato content assistant |
-| [`@muench-dev/n8n-nodes-capacities`](https://www.npmjs.com/package/@muench-dev/n8n-nodes-capacities) | 448 | Capacities note-taking app |
 
 ---
 
